@@ -1,4 +1,4 @@
-# Learning-C-
+# Learning-C++
 C++ programming Practice and problem-solving Journey.
 # 💻 C++ Learning & Problem Solving Journey
 
